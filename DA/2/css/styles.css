@@ -1,0 +1,88 @@
+/* GENERAL STYLING */
+body {
+  font-size: 16px;
+  font-family: Helvetica, Arial, sans-serif;
+  background-color: rgb(230, 218, 212);
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  text-align: center;
+  color: rgb(255, 65, 65);
+}
+
+h1{
+  font-size: 70px;
+}
+
+h2{
+  font-size: 40px;
+}
+
+h3{
+  font-size: 30px;
+}
+
+
+
+.paragraph {
+  font-size: 1rem;
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.paragraph:hover {
+  font-size: larger;
+  font-style: bold;
+  border: 2px solid rgb(255, 65, 65);
+  background-color: rgb(222, 183, 177);
+  border-radius: 10px;
+}
+
+blockquote {
+  font-style: italic;
+}
+
+footer {
+  font-size: 0.8rem;
+}
+
+a:link{
+  color: rgb(255, 65, 65);
+}
+
+a:activated{
+  color: rgb(255, 123, 123);
+}
+
+a:visited{
+  color: rgb(119, 9, 9);
+}
+
+a:hover{
+  font-size: larger;
+}
+
+ul{
+  color: rgb(153, 7, 7);
+}
+
+nav {
+  border: 2px solid rgb(255, 65, 65);
+  background-color: rgb(222, 183, 177);
+  border-radius: 25px;
+  position: sticky;
+  top: 20px;
+}
+
+#Liste_rechts {
+  position: relative;
+  left: 350px;
+}
+
+#Liste_links {
+  position: absolute;
+}

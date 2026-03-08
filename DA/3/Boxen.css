@@ -1,0 +1,251 @@
+.Box {
+    border: 4px solid rgb(191, 143, 85);
+    background-color: rgb(225, 175, 114);
+    position: absolute;
+}
+
+.Ks, .Strich, .Pfeil{
+    color: transparent;
+}
+
+.Klappe{
+    color: transparent;
+}
+
+#Box1{
+    width: 200px;
+    height: 400px;
+    top: 50px;
+    left: 200px;
+}
+
+#Box2{
+    width: 350px;
+    height: 200px;
+    top: 260px;
+    left: 50px;
+}
+
+#Box3{
+    width: 300px;
+    height: 300px;
+    top: 175px;
+    left: 300px;
+}
+
+.wrapper {
+    position: relative;
+    margin: auto;
+    width: 650px;
+}
+
+.Ks{
+    border: 4px solid rgb(208, 187, 166);
+    background-color: rgb(243, 232, 218);
+    position: absolute;
+}
+
+#Ks1{
+    width: 25px;
+    height: 400px;
+    top: -4px;
+    left: 85px;
+}
+
+#Ks2{
+    width: 45px;
+    height: 200px;
+    top: -4px;
+    left: 150px;
+}
+
+#Ks3{
+    width: 35px;
+    height: 300px;
+    top: -4px;
+    left: 120px;
+}
+
+#Ks4{
+    top: 85px;
+    left: 190px;
+    transform: rotate(20deg);
+}
+
+#Ks5{
+    width: 100px;
+    top: 55px;
+    left: 80px;
+    transform: rotate(25deg);
+}
+
+.Kat{
+    border: 4px solid rgb(199, 171, 143);
+    background-color: rgb(234, 217, 195);
+    position: absolute;
+}
+
+#Kat1{
+    width: 125px;
+    height: 40px;
+    top: 50px;
+    left: 35px;
+    transform: rotate(8deg);
+    text-align: center;
+}
+
+#Kat2{
+    width: 175px;
+    height: 30px;
+    top: 70px;
+    left: 80px;
+    transform: rotate(-5deg);
+    text-align: center;
+}
+
+#Kat3{
+    width: 175px;
+    height: 40px;
+    top: 90px;
+    left: 55px;
+    transform: rotate(2deg);
+    text-align: center;
+}
+
+.Klappe{
+    border: 3px solid rgb(191, 143, 85);
+    background-color: rgb(225, 175, 114);
+    position: absolute;
+    height: 0px;
+}
+
+#Klappe1_1 {
+    width: 100px;
+    left:-4px;
+    top: -4px;
+    transform: rotate(-5deg);
+    transform-origin: top left;
+}
+
+#Klappe1_2{
+    width: 100px;
+    right:-4px;
+    top: -4px;
+    transform: rotate(2deg);
+    transform-origin: top right;
+}
+
+#Klappe2_1 {
+    width: 175px;
+    left:-4px;
+    top: -4px;
+    transform: rotate(-3deg);
+    transform-origin: top left;
+}
+
+#Klappe2_2{
+    width: 175px;
+    right:-4px;
+    top: -4px;
+    transform: rotate(6deg);
+    transform-origin: top right;
+}
+
+#Klappe3_1 {
+    width: 150px;
+    left:-4px;
+    top: -4px;
+    transform: rotate(-7deg);
+    transform-origin: top left;
+}
+
+#Klappe3_2{
+    width: 150px;
+    right:-4px;
+    top: -4px;
+    transform: rotate(3deg);
+    transform-origin: top right;
+}
+
+#Box1:hover #Klappe1_1{
+    transform: rotate(-35deg);
+    transform-origin: top left;
+    transition: all 0.5s ease;
+}
+
+#Box1:hover #Klappe1_2{
+    transform: rotate(30deg);
+    transform-origin: top right;
+    transition: all 0.5s ease;
+}
+
+#Box2:hover #Klappe2_1{
+    transform: rotate(-65deg);
+    transform-origin: top left;
+    transition: all 0.5s ease;
+}
+
+#Box2:hover #Klappe2_2{
+    transform: rotate(55deg);
+    transform-origin: top right;
+    transition: all 0.5s ease;
+}
+
+#Box3:hover #Klappe3_1{
+    transform: rotate(-70deg);
+    transform-origin: top left;
+    transition: all 0.5s ease;
+}
+
+#Box3:hover #Klappe3_2{
+    transform: rotate(80deg);
+    transform-origin: top right;
+    transition: all 0.5s ease;
+}
+
+.Box:hover .Kat{
+    font-size: x-large;
+    transition: all 0.5s ease;
+}
+
+.Strich {
+    border: 3px solid rgb(0, 0, 0);
+    position: absolute;
+    height: 0px;
+}
+
+#Strich1 {
+    top: 275px;
+    left: 15px;
+}
+
+#Strich2 {
+    transform: rotate(90deg);
+    top: 240px;
+    left: 30px;
+}
+
+#Strich3 {
+    transform: rotate(90deg);
+    top: 240px;
+    left: 0px;
+}
+
+.Pfeil {
+    border-left: 10px solid transparent; 
+    border-right: 10px solid transparent;
+    border-bottom: 10px solid black;
+    position: absolute;
+    height: 0px;
+    width: 0;
+}
+
+#Pfeil1{
+    top: 210px;
+    left: 15px;
+}
+
+#Pfeil2{
+    top: 210px;
+    left: 45px;
+}

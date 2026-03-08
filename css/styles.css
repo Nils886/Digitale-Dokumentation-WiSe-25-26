@@ -1,0 +1,140 @@
+body {
+  font-size: 20px;
+  background-color: #000000;
+}
+.container {
+  display: flex;
+}
+a {
+  color: #E8ABAB;
+  text-decoration: none; 
+}
+a:hover {
+    color: #7B1919;
+}
+
+
+
+
+
+
+
+
+.dropbtn {
+  color: #E8ABAB;
+  padding: 8px;
+  font-size: 16px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dropbtn {
+  position: relative;
+  display: inline-block;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #8E3939;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+  top: 100%;
+  right: 0;
+  max-height: 80vh;
+  overflow-y: auto;
+  font-family: 'Alumni Sans';
+}
+.dropdown-content a {
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+
+.dropdown-content a:hover {background-color: #ddd;}
+.dropdown:hover .dropdown-content {display: block;}
+.dropdown:hover .dropbtn {background-color: #F34A4A;}
+
+#Flex1 {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #7B1919;
+  position: fixed;
+  z-index: 999;
+}
+
+#Überschrift1 {
+  font-size: 60px;
+  flex-grow: 3;
+  padding: 10px;
+  color: #E8ABAB;
+  font-family: 'Alumni Sans SC';
+}
+
+#HB {
+  
+  flex-grow: 1;
+}
+#BDD {
+  
+  flex-grow: 1;
+}
+
+
+
+
+
+
+
+
+#Flex2 {
+  flex-direction: column;
+  
+}
+#Flex3 {
+  flex-direction: column;
+  background-color: #8E3939;
+}
+#Flex4 {
+  flex-direction: column;
+  
+  background-color: #7B1919;
+}
+
+
+#Platzhalter {
+  height: 100px;
+}
+
+
+
+
+
+
+.Bild {
+  margin-bottom: 2.5%;
+  max-width: 95%;
+  height:auto;
+  margin-left: 2.5%;
+}
+#Impressum {
+  text-align: center;
+  padding: 30px;
+  font-size: 18px;
+  color: #E8ABAB;
+  font-family: 'Alumni Sans';
+}
+#HB img,
+#BDD img {
+  width: 70px;
+  height: 70px;
+  display: block;
+  border: none;
+}
+
